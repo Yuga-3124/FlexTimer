@@ -102,12 +102,12 @@
         function startDownload() {
             const link = document.createElement('a');
             
-            // 💡 修正ポイント：Dropboxの直リンクを設定（警告なしで爆速即時DL）
-            // ※【注意】URLの末尾が必ず「dl=1」になっていることを確認してください
-            const dropboxUrl = 'https://www.dropbox.com/scl/fi/wjfnzlvunzuddup9ahwpm/FlexTimer.zip?rlkey=f15q9vcj7xadz4gaz6h7n0rdz&st=hjve911j&dl=1';
+            // 💡 修正ポイント：最新のGitHub Releaseから直接ダウンロード
+            // ※【注意】latest/download は常に最新リリースの FlexTimer.exe を指します
+            const releaseUrl = 'https://github.com/Yuga-3124/FlexTimer/releases/latest/download/FlexTimer.exe';
             
-            link.setAttribute('href', dropboxUrl);
-            link.setAttribute('download', 'FlexTimer.zip');
+            link.setAttribute('href', releaseUrl);
+            link.setAttribute('download', 'FlexTimer.exe');
             
             link.style.display = 'none';
             document.body.appendChild(link);
